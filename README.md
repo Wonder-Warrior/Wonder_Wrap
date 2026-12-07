@@ -1,4 +1,4 @@
-# Wonder Wrap
+# Wonder Wrap (DISCONTINUED)
 
 A lightweight (< 150 MB active, ~18 MB idle) replacement for the Windows 11 Xbox Game Bar **Captures** widget. Supports Instant Replay, manual recording, screenshots, and live desktop + mic audio without DLL injection or graphics API hooking.
 
@@ -37,6 +37,8 @@ A lightweight (< 150 MB active, ~18 MB idle) replacement for the Windows 11 Xbox
 Requirements: Windows 11 (x64), Python 3.12+ with `pyinstaller`, Visual Studio 2022 Build Tools (UWP + SDK `10.0.22621.0`), FFmpeg 9.1+ with `gfxcapture`.
 
 ```powershell
+
+[NOTE: AS MUCH AS THE CONCEPT IS CONVENIENT AND BETTER TO USE, THIRD PARTY IMPLIMENTATION IS NOT AS IT WOULD ONLY PROVIDE VALUE IF XBOX ITSELF IMPLEMENT IT]
 # Builds using VERSION file (or pass -Version 1.2.0 to bump automatically)
 powershell -ExecutionPolicy Bypass -File .\build_release.ps1
 ```
