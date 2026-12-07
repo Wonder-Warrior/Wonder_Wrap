@@ -38,12 +38,13 @@ Requirements: Windows 11 (x64), Python 3.12+ with `pyinstaller`, Visual Studio 2
 
 ```powershell
 
-[NOTE: AS MUCH AS THE CONCEPT IS CONVENIENT AND BETTER TO USE, THIRD PARTY IMPLIMENTATION IS NOT AS IT WOULD ONLY PROVIDE VALUE IF XBOX ITSELF IMPLEMENT IT]
 # Builds using VERSION file (or pass -Version 1.2.0 to bump automatically)
 powershell -ExecutionPolicy Bypass -File .\build_release.ps1
 ```
 
 Output: `dist\WonderWrap_Installer.exe`
+
+[NOTE: AS MUCH AS THE CONCEPT IS CONVENIENT AND BETTER TO USE, THIRD PARTY IMPLIMENTATION IS NOT AS IT WOULD ONLY PROVIDE VALUE IF XBOX ITSELF IMPLEMENT IT]
 
 ## License
 
